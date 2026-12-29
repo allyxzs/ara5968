@@ -1,0 +1,33 @@
+{
+ "n": 5968,
+ "name": "Milk & Artisan Cheese Guide",
+ "function": "Guide to hygiene in milking and milk",
+ "palette": "#2a9d8f",
+ "layout": "field",
+ "port": 59680,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  28.5,
+  3.17,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (dairy tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 78 a38 30 0 0 1 72 0 Z\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M16 92 h88\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"4\"/><circle cx=\"72\" cy=\"58\" r=\"4\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"4\"/></svg>"
+}
