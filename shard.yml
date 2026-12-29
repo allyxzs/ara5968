@@ -1,0 +1,10 @@
+name: ara5968
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Milk & Artisan Cheese Guide — Guide to hygiene in milking and milk (ARA 5968, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5968:
+    main: src/main.cr
